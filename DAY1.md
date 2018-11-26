@@ -43,5 +43,14 @@ ansible -i --list-hosts all
  _deprecation_warnings=Fals_e 
 
 
-ansible -i dev --list-hosts all
+ ansible -i dev --list-hosts all
 
+ ansible -m ping all
+
+ansible -m command -a 'echo Hi' all
+
+ansible --list-hosts webserver
+
+ansible --list-hosts "*"
+
+ansible --list-hosts \!control
