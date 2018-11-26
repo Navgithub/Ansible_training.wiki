@@ -60,3 +60,23 @@ ansible -m command -a 'hostname' all
 
 ansible-playbook playbook/ hostname.yml
 
+
+https://docs.ansible.com/ansible/latest/modules/apt_module.html#apt-module
+
+
+-- Install ngnix
+ps -ef | grep nginx
+
+service nginx status
+
+
+-- Check if application is runing
+
+wget -qO- http://lb01 | less
+
+ cd   /etc/apache2/sites-availabe$ 
+
+ cd ../sites-anabled
+
+ansible -m setup db01
+
