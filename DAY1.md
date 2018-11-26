@@ -54,3 +54,9 @@ ansible --list-hosts webserver
 ansible --list-hosts "*"
 
 ansible --list-hosts \!control
+
+ansible -m command -a 'hostname' all
+
+
+ansible-playbook playbook/ hostname.yml
+
