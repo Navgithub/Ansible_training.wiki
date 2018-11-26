@@ -9,6 +9,8 @@ vagrant up
 
 vagrant ssh
 
+ifconfig
+
 alias lt='ls -ltra'
 
 alias bashrc='vim ~/.bashrc'
@@ -34,11 +36,11 @@ vim dev
 ansible -i --list-hosts all
 
 # ADD ansible.cfg
-` [defaults]
+ _[defaults]_
 
- inventory = ./dev
+ _inventory = ./dev_
 
- deprecation_warnings=False '
+ _deprecation_warnings=Fals_e 
 
 
 ansible -i dev --list-hosts all
