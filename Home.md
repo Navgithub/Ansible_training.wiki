@@ -33,12 +33,12 @@ sudo vim /etc/hostname
 vim dev
 ansible -i --list-hosts all
 
-ADD ansible.cfg
- [defaults]
+# ADD ansible.cfg
+` [defaults]
 
  inventory = ./dev
 
- deprecation_warnings=False
+ deprecation_warnings=False '
 
 
 ansible -i dev --list-hosts all
