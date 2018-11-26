@@ -80,3 +80,8 @@ wget -qO- http://lb01 | less
 
 ansible -m setup db01
 
+
+ansible -a "netstat -an" db01
+
+
+
