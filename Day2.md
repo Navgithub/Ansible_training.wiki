@@ -46,7 +46,12 @@ server {
 
 
 ###  Ansible Tower
-$ vagrant init ansible/tower
-$ vagrant up --provider virtualbox
-$ vagrant ssh
+ $ vagrant init ansible/tower
+ $ vagrant up --provider virtualbox
+ $ vagrant ssh
+
+       https://10.42.0.42/
+
+    Username: admin
+    Password: pYL8RHUEHhWq
                                          
