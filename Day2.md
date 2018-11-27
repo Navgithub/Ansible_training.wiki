@@ -45,4 +45,8 @@ server {
         mysql_user: name=demo password=demo priv=demo.*:ALL host='%' state=present
 
 
+###  Ansible Tower
+$ vagrant init ansible/tower
+$ vagrant up --provider virtualbox
+$ vagrant ssh
                                          
